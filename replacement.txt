@@ -1,0 +1,11 @@
+                // Add timeline event
+                val timelineEvent = CaseTimelineEventEntity(
+                    id = UUID.randomUUID().toString(),
+                    caseId = caseId,
+                    type = "PRESCRIPTION",
+                    referenceId = prescriptionId,
+                    title = "Prescription ${prescription.prescriptionNumber} issued",
+                    description = "New prescription sent to patient.",
+                    createdAt = System.currentTimeMillis()
+                )
+                viewModel.insertTimelineEvent(timelineEvent)

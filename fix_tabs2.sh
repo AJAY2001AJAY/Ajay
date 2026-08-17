@@ -1,0 +1,2 @@
+#!/bin/bash
+sed -i -e '/Tab(/,/)/c\                    Tab(\n                        selected = selectedTab == index,\n                        onClick = { selectedTab = index }\n                    ) {\n                        Text(\n                            text = title,\n                            modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp),\n                            maxLines = 1,\n                            softWrap = false\n                        )\n                    }' app/src/main/java/com/example/ui/doctor/DoctorPatientCaseFile.kt

@@ -1,0 +1,6 @@
+{
+  "name": "Homeopathy Care",
+  "description": "A demo homeopathy doctor-patient platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

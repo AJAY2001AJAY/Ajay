@@ -1,0 +1,3 @@
+#!/bin/bash
+sed -i '/fun getActiveCasesCount()/a \
+    fun getTimelineEventsForCase(caseId: String) = repository.getTimelineEventsForCase(caseId)\n    fun createMockTimelineEvent(caseId: String) {\n        viewModelScope.launch {\n            repository.insertTimelineEvent(com.example.data.CaseTimelineEventEntity(\n                id = java.util.UUID.randomUUID().toString(),\n                caseId = caseId,\n                type = "MOCK",\n                referenceId = null,\n                title = "Mock Event",\n                description = "This is a mock timeline event.",\n                createdAt = System.currentTimeMillis()\n            ))\n        }\n    }' app/src/main/java/com/example/ui/AppViewModel.kt
